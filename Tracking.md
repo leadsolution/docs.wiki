@@ -21,4 +21,4 @@ http://espanha.leadsolution.com.br/tracker/track/AABBCCC?redirect=http://google.
 ```
 And in the conversion page of the campaign:
 ```
-<img src="http://espanha.leadsolution.com.br/tracker/track/123?output=img&name=Joe&email=joe@example.com" width="1" height="1" />
+<img src="http://espanha.leadsolution.com.br/tracker/convert/123?output=img&name=Joe&email=joe@example.com" width="1" height="1" />
